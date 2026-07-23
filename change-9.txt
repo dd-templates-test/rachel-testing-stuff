@@ -1,0 +1,1 @@
+change for PR 9: docs: clarify contribution guidelines
