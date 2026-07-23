@@ -1,0 +1,1 @@
+change for PR 11: perf: optimize image loading on homepage
