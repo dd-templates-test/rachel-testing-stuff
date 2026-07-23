@@ -1,0 +1,1 @@
+change for PR 10: fix typo in error message
